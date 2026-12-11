@@ -62,12 +62,12 @@
 12007,trait_curse_each_round,each_round,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,curse,random,2,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
 12008,trait_devil_of_greed_tax_collector,each_round,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,curse,previous_bet,,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
 12009,trait_crab_harvest_night_blessing,each_round;night,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,blessing,crab,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
-12010,trait_crab_harvest_night_predator,each_round;night,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,crab,1,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
+12010,trait_crab_harvest_night_predator,each_round;night,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,crab,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
 12011,trait_chicken_clock_morning_blessing,each_round;morning,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,blessing,chicken,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
-12012,trait_chicken_clock_morning_predator,each_round;morning,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,chicken,1,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
+12012,trait_chicken_clock_morning_predator,each_round;morning,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,chicken,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
 12013,trait_oh_deer_evening_blessing,each_round;evening,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,blessing,deer,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
-12014,trait_oh_deer_evening_predator,each_round;evening,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,deer,1,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
+12014,trait_oh_deer_evening_predator,each_round;evening,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,deer,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
 12015,trait_fish_fortune_night_fortune,each_round;night,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,fortune,fish,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
-12016,trait_fish_fortune_night_blessing_predator,each_round;night,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,blessing;predator,fish;fish,1;1,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
+12016,trait_fish_fortune_night_blessing_predator,each_round;night,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,fish,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
 12017,trait_flourish_evening_fortune,each_round;evening,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,fortune,gourd,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0
-12018,trait_flourish_evening_blessing_predator,each_round;evening,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,blessing;predator,gourd;gourd,1;1,round,0%,0,0,0,0,0,0,0,,,,,,,,,,0
+12018,trait_flourish_evening_blessing_predator,each_round;evening,100%,0%,0,0%,0%,0%,99999999999999900000%,0%,0%,0%,0%,0%,0%,0%,0%,0,0,0,,0,0,0,0%,predator,gourd,1,game,0%,0,0,0,0,0,0,0,,,,,,,,,,0

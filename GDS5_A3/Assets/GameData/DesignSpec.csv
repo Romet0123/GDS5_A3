@@ -10,28 +10,64 @@ Config ID,Item Name,Category,Description,Rarity,Visible,Only in Devil Pact,Unloc
 0,Two More Times,Talisman,"+2 Dice Rolls, -10% value for all symbols",Common,TRUE,FALSE,None,Passive,,
 1,Roll and Roll,Talisman,On any roll: 10% chance to gain +1 additional roll,Common,TRUE,FALSE,None,Passive,,
 2,Shrimp Swarm,Talisman,Each time <sprite=5> appears: 20% chance to gain +1 Dice Per Level (30% chance if betting on <sprite=5>),Uncommon,TRUE,FALSE,None,Passive,,
-3,Fish Fortune,Talisman,"Put Fortune on <sprite=3>. Each Night: <sprite=3> gains 1 permanent Fortune and temporary Blessing & Predator for that level.
-Blessed Symbols: +20% value on blessed symbols.
-Predator: When bet on and rolled, the Predator gains +N% value and a random other symbol loses N% value, where N is the number of all active modifiers this level.
-Fortune Symbols: if you bet on and roll hit the Fortune symbol, you get 2 <sprite=6>.",Uncommon,TRUE,FALSE,None,Passive,,
-4,Flourish,Talisman,"Put Fortune on <sprite=1>. Each Evening: <sprite=1> gains 1 permanent Fortune and temporary Blessing & Predator for that level.
-Blessed Symbols: +20% value on blessed symbols.
-Predator: When bet on and rolled, the Predator gains +N% value and a random other symbol loses N% value, where N is the number of all active modifiers this level.
-Fortune Symbols: if you bet on and roll hit the Fortune symbol, you get 2 <sprite=6>.",Uncommon,TRUE,FALSE,None,Passive,,
-5,Crab Harvest,Talisman,<sprite=4> +10% value. Each Night: <sprite=4> gains 1 permanent Blessing and temporary Predator for that round.,Uncommon,TRUE,FALSE,None,Passive,,
-6,Chicken Clock,Talisman,<sprite=2> +10% value. Each Morning: <sprite=2> gains 1 permanent Blessing and temporary Predator for that round.,Uncommon,TRUE,FALSE,None,Passive,,
-7,Oh Deer,Talisman,<sprite=0> +10% value. Each Evening: <sprite=0> gains 1 permanent Blessing and temporary Predator for that round.,Uncommon,TRUE,FALSE,None,Passive,,
+3,Fish Fortune,Talisman,"Put Abundance on <sprite=3>.
+
+Each Night: Put 1 permanent Abundance and Predator on <sprite=3>.
+
+Abundance: if you bet on and roll hit the Abundance symbol, you get 2 <sprite=6>.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
+4,Flourish,Talisman,"Put Abundance on <sprite=1>.
+
+Each Evening: Put 1 permanent Abundance and Predator on <sprite=1>.
+
+Abundance: if you bet on and roll hit the Abundance symbol, you get 2 <sprite=6>.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
+5,Crab Harvest,Talisman,"<sprite=4> +10% value.
+
+Each Night: Put 1 permanent Blessing and Predator on <sprite=4>.
+
+Blessing: +20% value on blessed symbols.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
+6,Chicken Clock,Talisman,"<sprite=2> +10% value.
+
+Each Morning: Put 1 permanent Blessing and Predator on <sprite=2>.
+
+Blessing: +20% value on blessed symbols.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
+7,Oh Deer,Talisman,"<sprite=0> +10% value.
+
+Each Evening: Put 1 permanent Blessing and Predator on <sprite=0>.
+
+Blessing: +20% value on blessed symbols.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
 8,Keep Double Up,Talisman,"When 2 dice match a symbol you are betting on, x2 value on that symbol",Common,TRUE,FALSE,None,Passive,,
 9,Keep Tribble Up,Talisman,"When 3 dice match a symbol you are betting on, x3 value on that symbol",Common,TRUE,FALSE,None,Passive,,
 10,All In,Talisman,"If you bet on only 1 symbol, that symbol gets +20% value for each dice hit",Rare,TRUE,FALSE,None,Passive,,
 11,Betting Tactic,Talisman,"If you bet on 2 or more symbols, each that symbol gets +20% value for each dice hit",Rare,TRUE,FALSE,None,Passive,,
 12,"Still Breathing, Still Gambling",Talisman,"If no hit this roll, gain +20% value to betting symbols' value for next roll.",Uncommon,TRUE,FALSE,None,Passive,,
-13,Silver Crab,Talisman,"Put Blessing on <sprite=4>, Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
-14,Silver Deer,Talisman,"Put Blessing on <sprite=0>, Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
-15,Silver Chicken,Talisman,"Put Blessing on <sprite=2>, Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
-16,Silver Fish,Talisman,"Put Blessing on <sprite=3>, Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
-17,Silver Shrimp,Talisman,"Put Blessing on <sprite=5>, Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
-18,Silver Gourb,Talisman,"Put Blessing on <sprite=1>, Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+13,Silver Crab,Talisman,"Put Blessing on <sprite=4>.
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+14,Silver Deer,Talisman,"Put Blessing on <sprite=0>.
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+15,Silver Chicken,Talisman,"Put Blessing on <sprite=2>.
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+16,Silver Fish,Talisman,"Put Blessing on <sprite=3>.
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+17,Silver Shrimp,Talisman,"Put Blessing on <sprite=5>.
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+18,Silver Gourb,Talisman,"Put Blessing on <sprite=1>.
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
 19,Discount,Talisman,-5 <sprite=6> Require For Active Talisman,Rare,TRUE,FALSE,None,Passive,,
 20,Bet Hard,Talisman,"Bet ceilling +15%, -1 Bet Slot Coverage",Rare,TRUE,FALSE,None,Passive,,
 21,More Slot Please,Talisman,"+1 Bet Slot Coverage, +10% Bet Ceiling",Uncommon,TRUE,FALSE,None,Passive,,
@@ -41,41 +77,50 @@ Fortune Symbols: if you bet on and roll hit the Fortune symbol, you get 2 <sprit
 ,,,,,,,,,,
 25,Shuffle Blessing,Talisman,Consume 15 <sprite=6>: Put 3 random positive modifer for 3 Random Symbols and Curse for other 3 Random Symbols this level.,Uncommon,TRUE,FALSE,None,Active,,Minimum: 10 Active Talisman
 26,Weather Blessing,Talisman,"Consume 20 <sprite=6>: Morning +2 Dice, Evening -30% KPI Requirement during that level, Night: +20% Bet Ceilling this level.",Uncommon,TRUE,FALSE,None,Active,,
-27,Dice Blessing,Talisman,Consume 20 <sprite=6> before going out of dice: +1 Dice.,Uncommon,TRUE,TRUE,None,Active,,
+27,Dice Blessing,Talisman,Consume 20 <sprite=6> before going out of dice: +1 Dice Roll Left.,Uncommon,TRUE,TRUE,None,Active,,
 28,Twist of Fate,Talisman,"Before rolling, you can activate the Devil Cheating immediately, +30 <sprite=6> and +10% Bet Ceilling during that level",Rare,FALSE,FALSE,None,Active,Removed from the game (balance update 02/11/2026),
 29,Double Down Where You Fall,Talisman,"Consume 20 <sprite=6>: If hit the next roll, -20% KPI Requirement. Otherwise +2 Dice",Rare,TRUE,FALSE,None,Active,,
 30,Lucky Pick,Talisman,Consume 5 <sprite=6>: Put a random modifer for a Random Symbol this level.,Common,TRUE,FALSE,None,Active,,
-31,Predator Sense,Talisman,"Consume 10 <sprite=6>: Choose a symbol, that chosen symbol will has Predator modifer this level. 
-Predator: When bet on and rolled, the Predator gains +N% value and a random other symbol loses N% value, where N is the number of all active modifiers this level.",Common,TRUE,FALSE,Predator,Active,,
+31,Predator Sense,Talisman,"Consume 10 <sprite=6>: Choose a symbol, that chosen symbol will has Predator modifer this level.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Common,TRUE,FALSE,Predator,Active,,
 32,Clean,Talisman,Consume 20 <sprite=6>: Clean a curse of a chosen cursed symbol.,Common,TRUE,FALSE,Blessing,Active,,
 33,Not Today,Talisman,Consume 50 <sprite=6>: Win The Current Level immediately and destroy this talisman,Legendary,TRUE,FALSE,None,Active,,
-34,The Combination,Talisman,"Consume 40 <sprite=6>: Choose a symbol. that chosen will have Predator and Blessing this level. 
-Predator: When bet on and rolled, the Predator gains +N% value and a random other symbol loses N% value, where N is the number of all active modifiers this level.
-Blessed: +20% value on blessed symbols.",Legendary,TRUE,FALSE,Predator + Blessing,Active,,
+34,The Combination,Talisman,"Consume 40 <sprite=6>: Choose a symbol. that chosen will have Predator and Blessing this level.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.
+
+Blessing: +20% value on blessed symbols.",Legendary,TRUE,FALSE,Predator + Blessing,Active,,
 35,Trolling With The Devil,Talisman,Consume 80 <sprite=6>: Activate The Devil Cheating but reverse their cheating effect.,Rare,TRUE,FALSE,None,Active,,
 36,Rewind Time,Talisman,"Consume 50 <sprite=6>: Win and Return to last level immediately, Keep the own talisman, also destroy this talisman",Rare,TRUE,FALSE,None,Active,,
 37,Devil Got Cooked,Talisman,"Consume 150 <sprite=6>: Deactive Devil's Cheating For Whole Game, and destroy this talisman.",Legendary,TRUE,FALSE,None,Active,,
 ,,,,,,,,,,
 38,Good Enough,Talisman,-1 Dice Rolls and -30% KPI Requirement,Uncommon,TRUE,FALSE,None,Passive,,
 39,Last Breath,Talisman,"When you use your final roll and still haven't meet KPI, you will gain 2 more dice rolls. After the effect trigged, destroy this talisman.",Legendary,TRUE,FALSE,None,Passive,,
-40,Roll to fortune,Talisman,"Each level, automatically put Fortune on 2 random symbols, if you bet on and roll hit the fortunate symbol, you get 2 <sprite=6>.",Common,TRUE,FALSE,None,Passive,,
+40,Roll to fortune,Talisman,"Each level, automatically put Abundance on 2 random symbols, if you bet on and roll hit the Abundance symbol, you get 2 <sprite=6>.",Common,TRUE,FALSE,None,Passive,,
 41,Power Spread,Talisman,"+ 1 Bet Slot Coverage. If you bet on cursed symbol, put 3 random modifer into other symbols.",Uncommon,TRUE,FALSE,None,Passive,,
-42,Predator,Talisman,"Each level, automatically put Predator on 1 random symbols. 
-Predator: When bet on and rolled, the Predator gains +N% value and a random other symbol loses N% value, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
+42,Predator,Talisman,"Each level, automatically put Predator on 1 random symbols.
+
+Predator: When bet on and rolled, the Predator gains +N% value until the end of the level, where N is the number of all active modifiers this level.",Uncommon,TRUE,FALSE,None,Passive,,
 43,Blessing,Talisman,"Each level, automatically put Blessing on 1 random symbols.
-Blessed Symbols: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
+
+Blessing: +20% value on blessed symbols.",Common,TRUE,FALSE,None,Passive,,
 44,Cursed Fortune,Talisman,"+10% Cheating Chance, Each time the Devil Cheating, +2 <sprite=6> for each negative modifiers on the board.",Uncommon,TRUE,FALSE,None,Passive,,
 45,Lucky Draw,Talisman,"When you take this talisman, +2 Random Talisman",Uncommon,TRUE,FALSE,None,Passive,,
 46,Investment,Talisman,Each Talisman that activate generates 4 <sprite=6>.,Rare,TRUE,FALSE,None,Passive,,
 47,Cheating to Grow,Talisman,"Each time the Devil Cheating, +10% Value for all symbols for the next roll.",Uncommon,TRUE,FALSE,None,Passive,,
 48,The Final Word,Talisman,Last Roll of the level +5% Value for all symbols (+1% for each talisman activated),Uncommon,TRUE,FALSE,None,Passive,,
-49,Curse,Talisman,"-20% KPI Requirement. Each level, put Curse on 2 random symbols
-Cursed Symbols: -20% value on cursed Symbols",Uncommon,TRUE,FALSE,None,Passive,,
-,,,,,,,,,,
-1000,Devil of Greed (Mortal Realm),Devil,"Start with Dice Blessing Talisman.
+49,Curse,Talisman,"-20% KPI Requirement. Each level, put Curse on 2 random symbols.
 
-Tax Collector: Each level, put Curse on your previous betting symbols, Cursed Symbols: -20% value of all symbols.
-Cheating from level 7: When you start rolling, 30% to put Curse on all symbols, Cursed Symbols: -20% value of all symbols.",Mortal Realm,TRUE,TRUE,None,,,
+Curse: -20% value on cursed Symbols",Uncommon,TRUE,FALSE,None,Passive,,
+,,,,,,,,,,
+1000,Devil of Greed (Mortal Realm),Devil,"Start with the Dice Blessing talisman.
+
+Tax Collector: each level, the symbols you bet on last level get Curse.
+
+Cheating (from level 7): when you start rolling, 30% chance the Devil puts Curse on all symbols for that level.
+
+Curse: -20% value on cursed symbols.",Mortal Realm,TRUE,TRUE,None,,,
 1001,Devil of Greed (Hungry Ghost Realm),Devil,"Start with Dice Blessing Talisman, +5% Bet Celling
 Skims 8% off every winning payout silently
 Cheating: Each level, 15% to -2 Rolls and -25% value of all symbols",Hungry Ghost Realm,TRUE,TRUE,Complete the Devil Greed,,,
